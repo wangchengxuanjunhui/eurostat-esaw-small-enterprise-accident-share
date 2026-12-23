@@ -1,0 +1,156 @@
+{
+  "manuscript": "Manuscript_draft_v0.2.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "sources": [
+      "阶段2-Eurostat企业规模/results_stage2.json",
+      "阶段2-Eurostat企业规模/sizeclass_panel_country_year.csv"
+    ],
+    "values": {
+      "raw_rows": 240,
+      "excluded_unknown": 25,
+      "excluded_unknown_fatal": 13,
+      "excluded_unknown_nonfatal": 12,
+      "excluded_denominator": 10,
+      "excluded_denominator_fatal": 5,
+      "excluded_denominator_nonfatal": 5,
+      "main_rows": 205,
+      "main_fatal": 102,
+      "main_nonfatal": 103,
+      "countries_by_year_fatal": [
+        24,
+        26,
+        27,
+        25
+      ],
+      "countries_by_year_nonfatal": [
+        24,
+        26,
+        27,
+        26
+      ],
+      "paired_country_years": 102,
+      "paired_countries": 27,
+      "fat_gt_dge4": 98,
+      "median_diff": 0.2672,
+      "median_ratio": 1.7685,
+      "negative_pairs": [
+        "LU 2021",
+        "LU 2024",
+        "NL 2022",
+        "NL 2023"
+      ]
+    },
+    "note": "Figure legend corrected in Manuscript_draft_v0.2.md: Portugal excluded for both severities in 2021, 2022 and 2024 (5 fatal + 5 non-fatal = 10 rows), together with Switzerland and Cyprus in 2021."
+  },
+  "Figure2": {
+    "sources": [
+      "阶段2-Eurostat企业规模/results_stage2.json",
+      "阶段2-Eurostat企业规模/sizeclass_panel_country_year.csv"
+    ],
+    "values": {
+      "year": 2023,
+      "n_countries": 27,
+      "fatal_median": 0.6071,
+      "nonfatal_median": 0.3632,
+      "employment_median": 0.5256,
+      "fatal_min": {
+        "country": "NL",
+        "value": 0.3548
+      },
+      "fatal_max": {
+        "country": "CY",
+        "value": 1.0
+      },
+      "nonfatal_min": {
+        "country": "HR",
+        "value": 0.1637
+      },
+      "nonfatal_max": {
+        "country": "CY",
+        "value": 0.5685
+      }
+    }
+  },
+  "Figure3": {
+    "sources": [
+      "阶段2-Eurostat企业规模/results_stage2.json"
+    ],
+    "values": {
+      "n_paired": 102,
+      "n_positive": 98,
+      "n_negative": 4,
+      "median_diff": 0.2672,
+      "q1": 0.1883,
+      "q3": 0.3463,
+      "min": -0.2673,
+      "max": 0.555,
+      "negative_pairs": [
+        "LU 2021 (-0.2673)",
+        "NL 2022 (-0.0656)",
+        "NL 2023 (-0.0586)",
+        "LU 2024 (-0.1505)"
+      ]
+    }
+  },
+  "Figure4": {
+    "sources": [
+      "阶段2-Eurostat企业规模/results_stage2.json"
+    ],
+    "values": {
+      "rows": [
+        {
+          "analysis": "Main analysis (known-size share)",
+          "fatal_median": 0.6047,
+          "fatal_n": 102,
+          "nonfatal_median": 0.3632,
+          "nonfatal_n": 103
+        },
+        {
+          "analysis": "A. Excluding unknown-size share >10%",
+          "fatal_median": 0.6042,
+          "fatal_n": 79,
+          "nonfatal_median": 0.3601,
+          "nonfatal_n": 95
+        },
+        {
+          "analysis": "B. Lower bound (unknown in denominator)",
+          "fatal_median": 0.5918,
+          "fatal_n": 102,
+          "nonfatal_median": 0.3333,
+          "nonfatal_n": 103
+        },
+        {
+          "analysis": "B. Upper bound (all unknown to small)",
+          "fatal_median": 0.6276,
+          "fatal_n": 102,
+          "nonfatal_median": 0.403,
+          "nonfatal_n": 103
+        },
+        {
+          "analysis": "C. Excluding series-break flag (b)",
+          "fatal_median": 0.6041,
+          "fatal_n": 100,
+          "nonfatal_median": 0.3617,
+          "nonfatal_n": 102
+        },
+        {
+          "analysis": "D. Micro enterprises (0–9 employees)",
+          "fatal_median": 0.2918,
+          "fatal_n": 102,
+          "nonfatal_median": 0.1117,
+          "nonfatal_n": 103
+        },
+        {
+          "analysis": "E. Excluding the 0-employee class (1–49 employees)",
+          "fatal_median": 0.5534,
+          "fatal_n": 102,
+          "nonfatal_median": 0.3414,
+          "nonfatal_n": 103
+        }
+      ],
+      "employment_median_fatal": 0.5272,
+      "employment_median_nonfatal": 0.5256
+    }
+  }
+}
